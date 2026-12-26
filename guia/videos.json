@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "A8GEcElToXA",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "INEMA Mods: seu Claude Code mostra o que vai sumir e pergunta antes de apagar",
+   "data": "2026-12-26",
+   "canal": "",
+   "fonte": "manual"
+  },
+  {
    "id": "7IsB8PBumXk",
    "tipo": "short",
    "formato": "9:16",
@@ -9,7 +19,7 @@
    "titulo": "O que o Claude Code vai apagar? Com o INEMA Mods, você vê e decide antes #shorts",
    "data": "2026-12-26",
    "canal": "",
-   "fonte": "auto"
+   "fonte": "manual"
   }
  ]
 }
